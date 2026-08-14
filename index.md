@@ -10,9 +10,9 @@ series: Ende des Kirchenjahres 2023
 summary: "Was Menschen hier Gutes tun, was sie an uns getan haben, hinterlässt Spuren. Die vergehen nicht angesichts des Todes, sondern bleiben. Bei uns, bei Gott. In seiner Zukunft sind sie aufgehoben. Da ist viel Hoffnung drin, für uns alle."
 source: pfarrplaner
 source_id: "6@planer.pfarr.tools"
-cover: cover.
+cover: leuchten-von-wolke-97.jpg
 cover_alt: "Titelbild zur Predigt \"Leuchten von Wolke 97\"."
-audio: audio.mp3
+audio: leuchten-von-wolke-97.mp3
 audio_duration: "11:46"
 legacy_id: 406
 events:
